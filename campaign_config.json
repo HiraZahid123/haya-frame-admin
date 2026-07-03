@@ -1,0 +1,21 @@
+{
+  "admin_username": "admin",
+  "admin_password": "admin123",
+  "meta_title": "صيدلية حيا – عراقنا فى كأس العالم",
+  "meta_description": "صورة بروفايل لدعم منتخب العراق في كأس العالم – صيدلية حيا",
+  "heading_main": "<span class=\"highlight\">عراقنا</span> فى كأس العالم<br>خلّي بروفايلك يشجّع",
+  "subheading": "قم بإنشاء صورة ملفك الشخصى للمنتخب الوطنى",
+  "download_btn_text": "تحميل الصورة",
+  "download_btn_subtext": "احفظ صورتك مع إطار الدعم للعراق",
+  "card_footer_text_1": "Show your pride. Support Iraq. Together to victory!",
+  "card_footer_text_2": "Haya Pharmacy — Your Partner for Wellbeing",
+  "default_share_msg": "🌿⚽ أنا أدعم منتخب العراق في كأس العالم!\nI support Iraq in the World Cup! 🇮🇶\n\n📸 احصل على إطار دعمك من صيدلية حيا:\n[URL]\n\n#العراق #كأس_العالم #صيدلية_حيا\n#Iraq #WorldCup2026 #HayaPharmacy",
+  "active_frame_path": "hayyyaa-frame.svg",
+  "previous_frames": [
+    {
+      "name": "إطار العراق الأساسي",
+      "path": "hayyyaa-frame.svg",
+      "uploaded_at": "2026-07-03 12:00:00"
+    }
+  ]
+}
